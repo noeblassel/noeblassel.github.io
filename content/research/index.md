@@ -64,6 +64,6 @@ a temperature-dependent domain (06/2024) [slides](../outreach/probas_2024.pdf)
 - ["New trends and applications around generalized Fokker-Planck operators" program](https://genfokkerplanck.sciencesconf.org) at Bernoulli Center, EPFL, Lausanne: Shape-sensitive spectral asymptotics for metastable timescales. [slides](../outreach/bernoulli2025.html)
 - ["Analysis and simulation of quantum and molecular systems"](https://sfb1481.rwth-aachen.de/news-events/events/analysis-and-simulation-of-quantum-and-molecular-systems) workshop, RWTH, Aachen. (05/2026) Shape-sensitive spectral asymptotics for overdamped Langevin dynamics. [slides](../outreach/slides_aachen.html)
 - [JuliaCon2026 (JuliaMolSim minisymposium)](https://juliacon.org/2026/), JGU, Mainz. (08/2026) Computing transport coefficients using Molly.jl. [slides](../outreach/juliacon2026.html)
-- [MOANSI International Workshop 2026](https://moansi2026.pages.math.cnrs.fr/), École des Ponts, Paris. (11/2026) Quantitative decorrelation estimates beyond the low-temperature regie [slides](../outreach/moansi2026.html)
+- [MOANSI International Workshop 2026](https://moansi2026.pages.math.cnrs.fr/), École des Ponts, Paris. (11/2026) Quantitative decorrelation estimates beyond the low-temperature regime [slides](../outreach/moansi2026.html)
 
 </div>
