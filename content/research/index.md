@@ -18,6 +18,8 @@ I am working on mathematical and algorithmic questions motivated by applications
 
 - *Mathematical analysis and numerical methods for the computation of transport coefficients in molecular dynamics*, Noé Blassel, Louis Carillo, Shiva Darshan, Raphaël Gastaldello, Alessandra Iacobucci, Elisa Marini, Régis Santet, Xiaocheng Shang, Gabriel Stoltz, Urbain Vaes, 2026. [arXiv](https://arxiv.org/abs/2605.10507), [HAL](https://hal.science/hal-05619533), [Code](https://github.com/shiva-darshan/CECAMSummerSchool2025)
 - *Learning on-the-fly quasi-stationarity diagnostics from low-dimensional surrogates*, Noé Blassel, 2026. [arXiv](https://arxiv.org/abs/2610.36078), [HAL](https://hal.science/hal-05843458v1), [Code](https://github.com/noeblassel/FlemingViotDiagnostics)
+- *Molly.jl: flexible, fast and differentiable molecular simulation*, Joe Greener et. al., 2026. [arXiv](https://arxiv.org/abs/2612.18790).
+- *Entropy dissipation and exponential convergence for adaptive biasing dynamics*, Noé Blassel, Louis Carillo, Antonin Coatantiec, Jean-Baptiste Himbert, Tony Lelièvre, 2026. [arXiv](https://arxiv.org/abs/2612.26619).
 
 </div>
 
@@ -42,6 +44,7 @@ I am one of the main contributors to the [`POPSRegression.jl`](https://pops-uq.g
 - "Stochastic algorithms" working group at CERMICS, Champs-Sur-Marne. (01/2026) Learning quasistationarity diagnostics for accelerated molecular dynamics. [slides](../outreach/gtamd_rnn.html)
 - ["New ideas in molecular dynamics" minisymposium, SCICADE 2026](https://easychair.org/smart-program/SciCADE2026/), University of Edinburgh. (06/2026) Learning quasistationarity diagnostics for accelerated molecular dynamics. [slides](../outreach/scicade2026.html)
 - [WCCM ECCOMAS 2026](https://wccm-eccomas2026.org), ECCOMAS PhD Olympiads, Munich. (07/2026) Spectral shape optimization and asymptotic analysis of metastability for accelerated MD.  [slides](../outreach/eccomas2026.html)
+- [AlgoSB 2026](https://sites.google.com/view/algosb2026/) Winter school, Cargèse. (11/2026) Practical session on rare-event sampling algorithms for molecular systems. [Code](https://github.com/noeblassel/RareEventLab)
 
 </div>
 
